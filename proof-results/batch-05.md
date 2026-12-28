@@ -1,6 +1,6 @@
 # Batch 05 - PRIORITY - checked 28 Dec 2026
 
-Pass: 1 | Near: 3 | Fail: 27 (pages, not ideas)
+Pass: 2 | Near: 2 | Fail: 27 (pages, not ideas)
 
 "not verified" = could not be confirmed. "no data" = Similarweb has no visits number, normally because the site is very small. * = date from the search tool, not confirmed on the page.
 
@@ -34,7 +34,7 @@ Pass: 1 | Near: 3 | Fail: 27 (pages, not ideas)
 | 97 | Throw blankets swallowing small sofa | decoranddish.org | https://decoranddish.org/blanket-storage-in-small-apartment | 29 Nov 2026 | no data (Nov 2026) | - | Similarweb | Fail | Good match on small-home blankets; Similarweb has no visits data |
 | 98 | Art between two wall lights | yellowbrickhome.com | https://yellowbrickhome.com/red-house-living-room-bookcase-built-in/ | 11 Dec 2026* | not shown (Sep 2026 page) | 82.16% | Similarweb | Fail | Only art framed by sconces in a built-in, no sizing, visits not shown |
 | 99 | Hide back of floating sofa | thecreativeshour.com | https://thecreativeshour.com/floating-sofa-layout-ideas/ | 17 Nov 2026 | 51.6K Nov 2026 | 100% | Similarweb | PASS | Whole page is about floating sofas, with ways to hide or dress the plain back; a roundup of other bloggers rooms |
-| 99 | Hide back of floating sofa | tidbitsandtwine.com | https://www.tidbitsandtwine.com/10-stylish-ideas-for-what-to-put-behind-a-couch/ | 17 Dec 2026 | not verified | not verified | - | Near | Exact match on an established blog; visits and US share not verified |
+| 99 | Hide back of floating sofa | tidbitsandtwine.com | https://www.tidbitsandtwine.com/10-stylish-ideas-for-what-to-put-behind-a-couch/ | 17 Dec 2026 | 44.5K, Nov 2026 | 87.99% | Similarweb | PASS | Exact match: what to put behind a floating sofa to hide its blank back |
 | 99 | Hide back of floating sofa | stealthedecor.com | https://stealthedecor.com/how-to-style-a-console-table-behind-a-sofa/ | 22 Nov 2026* | no data | not verified | Similarweb (no data) | Fail | Good match, but too few visits to count |
 | 100 | Table runner into lap | thethriftyabode.com | https://thethriftyabode.com/christmas-table-runner-ideas/ | 15 Dec 2026* | 16 Nov 2026 | 100% | Similarweb | Fail | Only overhang length, and visits far too low |
 
