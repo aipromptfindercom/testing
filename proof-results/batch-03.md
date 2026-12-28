@@ -1,0 +1,44 @@
+# Batch 03 - PRIORITY - checked 28 Dec 2026
+
+Pass: 0 | Near: 1 | Fail: 24 (pages, not ideas)
+
+"not verified" = could not be confirmed. "no data" = Similarweb has no visits number, normally because the site is very small. * = date from the search tool, not confirmed on the page.
+
+| No. | Idea | Site | Page link | Page date | Visits and month | USA share | Where the visits number came from | Pass, near or fail | Why |
+|---|---|---|---|---|---|---|---|---|---|
+| 41 | Will a no-drill hook fit over my bedroom door? (tool) | decorthrift.com | https://decorthrift.com/over-the-door-bathroom-storage/ | 13 Nov 2026 | 932 (Nov 2026) | 100% | Similarweb | Fail | Visits far too low; page is about a bathroom door |
+| 41 | Will a no-drill hook fit over my bedroom door? (tool) | organizedcorners.com | https://organizedcorners.com/over-the-door-organizer-fit/ | 12 Nov 2026 | no data | not verified | Similarweb | Fail | Good match, but Similarweb has no traffic data |
+| 42 | Hide rental wire shelves with fabric edges (blog) | thethriftyapartment.com | https://thethriftyapartment.com/diy-wire-shelf-covers/ | 9 Dec 2026 (updated) | 15.6K (Nov 2026) | 100% | Similarweb | Fail | Visits under 20K and it uses foam board, not fabric |
+| 42 | Hide rental wire shelves with fabric edges (blog) | cozylittlehouse.com | https://cozylittlehouse.com/turn-a-bookcase-into-storage-with-a-muslin-curtain | 1 Dec 2026 | 61.6K (May 2025) | 67.48% | Similarweb | Fail | Bookcase curtain, not wire shelves; traffic month too old |
+| 43 | Will your dresser drawers open beside the bed? (tool) | decorrules.com | https://decorrules.com/dresser-placement-drawer-clearance/ | 7 Nov 2026 | no data (Nov 2026) | - | Similarweb | Fail | Good match, but Similarweb shows no visits; Similarweb has no visits data |
+| 43 | Will your dresser drawers open beside the bed? (tool) | jraeo.com | https://jraeo.com/furniture/2026/12/44928/how-to-measure-dresser-drawer-clearance-beside-a-bed/ | 7 Dec 2026 | no data (Nov 2026) | - | Similarweb | Fail | Exact match; Similarweb has no visits data |
+| 44 | Will your fitted sheet fit over a mattress topper? (tool) | alexeverydayfinds.com | https://alexeverydayfinds.com/home/fitted-sheet-pocket-depth-guide/ | 3 Dec 2026 | no data (Nov 2026) | - | Similarweb | Fail | Exact match with calculator; Similarweb has no visits data |
+| 45 | Which blankets will fit in your storage bench? (tool) | brigitteathome.com | https://brigitteathome.com/blanket-storage/ | 14 Dec 2026 | no data (Nov 2026) | - | Similarweb | Fail | Only partly about benches; Similarweb shows no visits; Similarweb has no visits data |
+| 46 | Make a bed look finished without a footboard (blog) | thelittlebird.co | https://thelittlebird.co/blogs/journal/how-to-style-a-throw-blanket-on-a-bed | 16 Dec 2026 | not verified | not verified | not verified | Fail | Throw styling only partly fits; visits and US share could not be checked |
+| 46 | Make a bed look finished without a footboard (blog) | theinspiredroom.net | https://theinspiredroom.net/10-collected-layers-winter-bedroom/ | 9 Dec 2026 | 49.7K (Nov 2026) | 71% | Similarweb | Fail | General bedroom layers, not about having no footboard |
+| 47 | The weekend closet makeover plan (printable) | nadinestay.com | https://nadinestay.com/the-weekend-shift-a-boring-closet-gets-a-quick-makeover/ | 2 Dec 2026 | 49.2K (Nov 2026) | 80.69% | Similarweb | Near | Partial match: a free-weekend closet makeover story, no printable plan |
+| 47 | The weekend closet makeover plan (printable) | simplyhomesorted.com | https://simplyhomesorted.com/how-to-declutter-your-closet-in-one-weekend/ | 2 Dec 2026 | 132, Nov 2026 | 82.01% | Similarweb | Fail | Exact weekend plan, but visits far too low; visits far too low |
+| 48 | How to split a shared closet fairly (tool) | shinesheets.com | https://www.shinesheets.com/shared-closet-organization/ | 23 Nov 2026 | 5.5K, Nov 2026 | 61.1% | Similarweb | Fail | Direct match; visits far too low |
+| 48 | How to split a shared closet fairly (tool) | simplyhomesorted.com | https://simplyhomesorted.com/how-couples-can-organize-a-shared-small-bedroom/ | 18 Nov 2026 | 132, Nov 2026 | 82.01% | Similarweb | Fail | Visits far too low; visits far too low |
+| 49 | Which wood tones work with your furniture? (tool) | creativelylivingblog.com | https://www.creativelylivingblog.com/ways-to-mix-different-wood-tones-for-a-cohesive-home/ | 12 Nov 2026 | 4.8K (Nov 2026) | 100% | Similarweb | Fail | Good match, but visits far too low |
+| 50 | How wide should curtains be for corner windows? (tool) | sizeandplace.com | https://sizeandplace.com/guides/corner-window-curtains/ | 12 Nov 2026 (last reviewed) | not verified | not verified | not verified | Fail | Exact match with panel maths, but visits and US share could not be checked |
+| 51 | Where should a bed skirt end? (tool) | talkaboutsleep.com | https://www.talkaboutsleep.com/articles/measure-a-bed-skirt-drop | 25 Nov 2026* | not verified (global rank about 2.2M, Sep 2026) | 100% (desktop, Sep 2026) | Similarweb | Fail | Good match, but traffic looks far too low; date from search data only |
+| 52 | How much wallpaper for a wall with closet doors? (tool) | addicted2decorating.com | https://www.addicted2decorating.com/the-storage-room-wallpaper-is-up.html | 13 Nov 2026 | 169.8K (Nov 2026) | 79.62% | Similarweb | Fail | Wallpapering a closet room, gives no amount needed |
+| 52 | How much wallpaper for a wall with closet doors? (tool) | rickyspears.com | https://www.rickyspears.com/tips/how-to-measure-a-room-for-wallpaper/ | 15 Dec 2026 | 5.2K (Apr 2025) | not verified | Similarweb | Fail | Covers closet openings, but visits far too low |
+| 53 | Can you center art above an uneven headboard? (tool) | - | - | - | - | - | - | No proof found | Only shop and company blogs matched |
+| 54 | How to divide a deep shelf into useful sections (tool) | thepatinanest.com | https://thepatinanest.com/closet-shelves/ | 5 Dec 2026 | 1.1K (Nov 2026) | 100% | Similarweb | Fail | Visits far too low |
+| 56 | How much fabric to cover a box spring? (tool) | - | - | - | - | - | - | No proof found | Only old tutorials (2011-2020) or shop pages |
+| 57 | Will a folding bed fit in your closet? (tool) | smallroombeds.com | https://smallroombeds.com/best-rollaway-bed-for-adults/ | 24 Nov 2026 | not verified | not verified | not verified | Fail | Gives folded sizes for closets, but visits and US share could not be checked |
+| 58 | How to space hooks on a narrow bedroom wall (tool) | erynwhalenonline.com | https://www.erynwhalenonline.com/entryway-wall-ideas/ | 3 Dec 2026 (updated) | not verified | not verified | not verified | Fail | Entryway peg rail only partly fits; visits could not be checked |
+| 59 | What size baskets fit your cube organizer? (tool) | organizedcorners.com | https://organizedcorners.com/cube-organizer-bin-sizes/ | 8 Nov 2026 | no data | not verified | Similarweb | Fail | Exact match, but Similarweb has no traffic data |
+| 60 | How to space pictures along a slanted wall (tool) | homebunks.com | https://homebunks.com/staircase-wall-decor-ideas/ | 5 Dec 2026 | 2.5K (Nov 2026) | 100% | Similarweb | Fail | Good match, but visits far too low |
+| 60 | How to space pictures along a slanted wall (tool) | hearthdiaries.com | https://hearthdiaries.com/gallery-wall-ideas-for-small-spaces/ | 28 Nov 2026 | 284 (Nov 2026) | 100% | Similarweb | Fail | Visits far too low; stairs are one small section |
+
+## New sites (not proof)
+
+| No. | Idea | Site | Page link | Page date | Visits and month | USA share | Where the visits number came from | Pass, near or fail | Why |
+|---|---|---|---|---|---|---|---|---|---|
+| 44 | Will your fitted sheet fit over a mattress topper? (tool) | herpickery.com | https://herpickery.com/bed-sheet-size-math/ | 1 Dec 2026 | no data | not verified | Similarweb | New site | Domain registered 11 Nov 2026 (domain record). Covers topper depth, but Similarweb has no traffic data |
+| 54 | How to divide a deep shelf into useful sections (tool) | everyspacesorted.com | https://everyspacesorted.com/blog/deep-closet-organization/ | 14 Nov 2026 | not verified | not verified | not verified | New site | Domain registered 4 Nov 2026 (domain record). Good match, but visits and US share could not be checked |
+| 55 | Will your curtains clear the window AC? (tool) | diyeasyblinds.com | https://diyeasyblinds.com/how-to-use-blackout-curtains-with-window-ac-unit/ | 13 Dec 2026 | not verified | not verified | not verified | New site | Domain registered 30 Nov 2026 (domain record). Good match, but visits and US share could not be checked |
+| 57 | Will a folding bed fit in your closet? (tool) | homeprimrose.com | https://homeprimrose.com/rollaway-bed-guide/ | 2 Nov 2026 | no data | not verified | Similarweb | New site | Domain registered 3 Nov 2026 (domain record). Similarweb has no traffic data |
